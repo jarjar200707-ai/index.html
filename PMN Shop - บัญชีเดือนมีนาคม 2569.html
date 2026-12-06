@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PMN Shop - บัญชีเดือนมีนาคม 2569</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sarabun:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+:root{--bg:#f4f6f2;--sf:#fff;--tx:#1c2a28;--mu:#5d6d6a;--ln:#d5dcd6;--ac:#0e5c57;--ac2:#e3efec;--ok:#1f7a3d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141b1a;--sf:#1c2625;--tx:#e6eeec;--mu:#9bb0ac;--ln:#2e3d3b;--ac:#5fc4ba;--ac2:#21393a;--ok:#6fd68c}}
+:root[data-theme="dark"]{--bg:#141b1a;--sf:#1c2625;--tx:#e6eeec;--mu:#9bb0ac;--ln:#2e3d3b;--ac:#5fc4ba;--ac2:#21393a;--ok:#6fd68c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 Sarabun,"Noto Sans Thai",Tahoma,sans-serif}
+main{max-width:980px;margin:0 auto;padding:16px}
+h1{font-size:1.5rem;margin:4px 0 0}
+.sub{color:var(--mu);margin:0 0 12px}
+nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px}
+nav button{flex:none;border:1px solid var(--ln);background:var(--sf);color:var(--tx);padding:8px 14px;border-radius:8px;font:inherit;cursor:pointer}
+nav button[aria-selected=true]{background:var(--ac);border-color:var(--ac);color:var(--bg);font-weight:700}
+button:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:10px;padding:14px;margin:10px 0}
+.card h2{font-size:1.1rem;margin:0 0 8px}
+.ah{display:flex;justify-content:space-between;gap:8px;font-weight:700;margin-bottom:6px}
+.ah span{color:var(--mu);font-weight:400}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:.92rem}
+th{text-align:left;color:var(--mu);font-weight:600;border-bottom:2px solid var(--ac);padding:6px}
+th.c{text-align:center;color:var(--ac)}
+td{padding:4px 6px;border-bottom:1px solid var(--ln);vertical-align:top}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.i{padding-left:28px}
+tr.nr td{color:var(--mu);font-style:italic;border-bottom:0;padding-top:0;padding-bottom:10px}
+tr.t td{font-weight:700;border-top:2px solid var(--ac);border-bottom:0}
+tr.b td{font-weight:600;background:var(--ac2)}
+.sep{border-left:2px solid var(--ln)}
+.ok{color:var(--ok);font-weight:600}
+ol{padding-left:22px;margin:0}li{margin:6px 0}
+</style></head><body><main>
+<h1>PMN Shop</h1>
+<p class="sub">บัญชีสำหรับเดือนมีนาคม 2569 · ระบบสมุดรายวัน 5 เล่ม → บัญชีแยกประเภท → งบทดลอง</p>
+<nav id="tabs" role="tablist"></nav>
+<div id="view"></div>
+</main>
+<script>
+const A={1101:'เงินสด',1102:'เงินฝากธนาคาร',1103:'ลูกหนี้การค้า',1201:'อุปกรณ์สำนักงาน (ชั้นวางสินค้าและโต๊ะแคชเชียร์)',2101:'เจ้าหนี้การค้า',2103:'เจ้าหนี้อื่น',3101:'ทุน-PMN Shop',3102:'ถอนใช้ส่วนตัว-PMN Shop',4101:'ขาย',4102:'ส่วนลดรับ',5101:'ซื้อสินค้า',6101:'ค่าไฟฟ้าและน้ำประปา',6102:'ค่าโทรศัพท์'};
+const JN={P:'สมุดรายวันซื้อ',S:'สมุดรายวันขาย',R:'สมุดรายวันรับเงิน',Y:'สมุดรายวันจ่ายเงิน',G:'สมุดรายวันทั่วไป'};
+const D=[
+['R',1,'เจ้าของนำเงินสดมาลงทุน',[[1101,150000],[3101,0,150000]]],
+['Y',1,'ซื้อชั้นวางสินค้าและโต๊ะแคชเชียร์เป็นเงินสด',[[1201,50000],[1101,0,50000]]],
+['Y',2,'ซื้อสมุดบันทึก A5 100 เล่ม เป็นเงินสด',[[5101,3200],[1101,0,3200]]],
+['Y',4,'ซื้อกระดาษถ่ายเอกสาร A4 50 รีม จ่ายเป็นเช็ค',[[5101,5000],[1102,0,5000]]],
+['P',5,'ซื้อปากกา 400 ด้าม เงินเชื่อ ราคา 1,600 หักส่วนลดการค้า 5% = 1,520 (1/5, n/15)',[[5101,1520],[2101,0,1520]]],
+['R',7,'ขายสมุดบันทึก A5 20 เล่ม รับเงินสด',[[1101,800],[4101,0,800]]],
+['S',8,'ขายกระดาษ A4 20 รีม x 120 เงินเชื่อ (1/5, n/15)',[[1103,2400],[4101,0,2400]]],
+['Y',11,'ชำระหนี้ร้านเครื่องเขียนแห่งสยาม (เกิน 5 วัน จึงไม่ได้ส่วนลด)',[[2101,1520],[1101,0,1520]]],
+['R',12,'ขายปากกา 800 และสมุด 2,000 ให้โรงเรียนเทพ รับเงินสดนำฝากธนาคารทันที',[[1102,2800],[4101,0,2800]]],
+['Y',13,'ซื้อชุดสีไม้ ยางลบ ไม้บรรทัด จ่ายเงินสด',[[5101,905],[1101,0,905]]],
+['R',14,'รับชำระหนี้ค่ากระดาษ (เกิน 5 วัน จึงไม่มีส่วนลดจ่าย)',[[1101,2400],[1103,0,2400]]],
+['Y',16,'เจ้าของถอนเงินสดไปใช้ส่วนตัว',[[3102,1500],[1101,0,1500]]],
+['R',18,'ขายกระดาษ A4 10 รีม x 120 รับเงินสด',[[1101,1200],[4101,0,1200]]],
+['P',20,'ซื้อดินสอกด 60x10=600 และไส้ดินสอกด 100x5=500 เงินเชื่อ (2/5, n/10)',[[5101,1100],[2101,0,1100]]],
+['G',22,'ได้รับบิลค่าไฟฟ้าและน้ำประปา',[[6101,3260],[2103,0,3260]]],
+['G',24,'ได้รับบิลค่าโทรศัพท์',[[6102,850],[2103,0,850]]],
+['Y',25,'ชำระหนี้ร้านมิตรเจริญ ภายใน 5 วัน ได้ส่วนลด 2% = 22',[[2101,1100],[1101,0,1078],[4102,0,22]]],
+['Y',28,'ชำระหนี้ค่าไฟฟ้าและน้ำประปา',[[2103,3260],[1101,0,3260]]],
+['Y',30,'ชำระหนี้ค่าโทรศัพท์',[[2103,850],[1101,0,850]]]];
+const NOTES=['ใช้ระบบบันทึกสินค้าแบบเป็นงวด (Periodic) ใช้บัญชีซื้อสินค้า/ขาย และบันทึกส่วนลดตามวิธีราคาเต็ม (Gross method)',
+'ซื้อปากกา 5 มี.ค.: 1,600 − ส่วนลดการค้า 5% (80) = 1,520 บันทึกเป็นยอดซื้อสุทธิ',
+'เงื่อนไข 1/5, n/15 หมายถึงชำระภายใน 5 วันนับจากวันที่ในใบแจ้งหนี้จึงได้ส่วนลด: ชำระ 11 มี.ค. (ครบกำหนดส่วนลด 10 มี.ค.) = ไม่ได้ส่วนลด',
+'รับชำระหนี้ 14 มี.ค. (ครบกำหนดส่วนลด 13 มี.ค.) = ไม่มีส่วนลดจ่าย รับเต็ม 2,400',
+'ชำระหนี้มิตรเจริญ 25 มี.ค. (ครบกำหนดส่วนลด 25 มี.ค.) ได้ส่วนลด 2% x 1,100 = 22 จึงจ่ายเงินสด 1,078',
+'ชุดสีไม้ ยางลบ ไม้บรรทัด (905 บาท) ถือเป็นสินค้าเพื่อขาย บันทึกเป็นซื้อสินค้า',
+'ชั้นวางสินค้าและโต๊ะแคชเชียร์บันทึกเป็นสินทรัพย์ (อุปกรณ์สำนักงาน) ไม่คิดค่าเสื่อมราคาเพราะไม่มีข้อมูลและยังไม่มีการปรับปรุงบัญชี',
+'เช็คที่จ่าย 4 มี.ค. (5,000) ตัดจากเงินฝากธนาคารซึ่งยังไม่มียอดคงเหลือ จึงมียอดเครดิต (เงินเบิกเกินบัญชี) 2,200 ณ สิ้นเดือน หากต้องการให้เป็นเงินสด ให้เปลี่ยนบัญชีในรายการวันที่ 4 และ 12 มี.ค.',
+'การรับชำระหนี้ 14 มี.ค. และการจ่ายชำระหนี้ทุกรายการ สมมติว่าเป็นเงินสด',
+'เจ้าหนี้การค้าใช้บัญชีเดียวรวมร้านเครื่องเขียนแห่งสยามและร้านมิตรเจริญเครื่องเขียน ลูกค้า 8 มี.ค. ไม่ระบุชื่อ ใช้ลูกหนี้การค้า ค่าไฟและค่าโทรศัพท์ที่ได้รับบิลแล้วยังไม่จ่ายบันทึกเป็นเจ้าหนี้อื่น'];
+const TABS=[['P','ซื้อ'],['S','ขาย'],['R','รับเงิน'],['Y','จ่ายเงิน'],['G','ทั่วไป'],['L','แยกประเภท'],['T','งบทดลอง'],['N','สมมติฐาน']];
+const n=v=>v?v.toLocaleString('en-US'):'';
+const dt=d=>d+' มี.ค. 69';
+let tab='P';
+const $=id=>document.getElementById(id);
+
+function journal(k){
+  const rows=D.filter(e=>e[0]===k);let TD=0,TC=0;
+  let h=`<div class="card"><h2>${JN[k]}</h2><div class="tw"><table><tr><th>วันที่</th><th>รายการ</th><th>เลขที่บัญชี</th><th class="n">เดบิต (บาท)</th><th class="n">เครดิต (บาท)</th></tr>`;
+  rows.forEach(([,d,nr,ls])=>{
+    ls.forEach(([c,dr=0,cr=0],i)=>{TD+=dr;TC+=cr;
+      h+=`<tr><td>${i?'':dt(d)}</td><td class="${cr?'i':''}">${A[c]}</td><td>${c}</td><td class="n">${n(dr)}</td><td class="n">${n(cr)}</td></tr>`});
+    h+=`<tr class="nr"><td></td><td colspan="4">(${nr})</td></tr>`});
+  return h+`<tr class="t"><td></td><td>รวม</td><td></td><td class="n">${n(TD)}</td><td class="n">${n(TC)}</td></tr></table></div>
+  <p class="${TD===TC?'ok':''}">${rows.length} รายการ · ${TD===TC?'✓ เดบิตเท่ากับเครดิต':'เดบิตไม่เท่ากับเครดิต'}</p></div>`}
+
+function ledger(){
+  const m={};
+  D.forEach(([j,d,,ls])=>ls.forEach(([c,dr=0,cr=0])=>{
+    m[c]=m[c]||{dr:[],cr:[]};
+    const cn=ls.filter(l=>dr?(l[2]||0)>0:(l[1]||0)>0).map(l=>A[l[0]]).join(', ');
+    m[c][dr?'dr':'cr'].push({d,cn,j:JN[j],v:dr||cr})}));
+  const sum=a=>a.reduce((s,x)=>s+x.v,0);
+  let h='';
+  Object.keys(m).sort().forEach(c=>{
+    const {dr,cr}=m[c],sd=sum(dr),sc=sum(cr),bal=sd-sc,len=Math.max(dr.length,cr.length);
+    const cell=x=>x?`<td>${dt(x.d)}</td><td>${x.cn}</td><td>${x.j}</td><td class="n">${n(x.v)}</td>`:'<td></td><td></td><td></td><td></td>';
+    const side=(cls,t)=>t.replace('<td>','<td class="'+cls+'">');
+    h+=`<section class="card"><div class="ah"><span style="color:var(--tx)">ชื่อบัญชี: ${A[c]}</span><span>เลขที่ ${c}</span></div><div class="tw"><table style="min-width:860px"><tr><th colspan="4" class="c">เดบิต</th><th colspan="4" class="c sep">เครดิต</th></tr><tr>`+
+    ['วันที่','รายการ','อ้างอิง','จำนวนเงิน'].map((t,i)=>`<th class="${i==3?'n':''}">${t}</th>`).join('')+
+    ['วันที่','รายการ','อ้างอิง','จำนวนเงิน'].map((t,i)=>`<th class="${i==3?'n':''}${i==0?' sep':''}">${t}</th>`).join('')+'</tr>';
+    for(let i=0;i<len;i++)h+='<tr>'+cell(dr[i])+side('sep',cell(cr[i]))+'</tr>';
+    h+=`<tr class="t"><td></td><td>รวม</td><td></td><td class="n">${n(sd)}</td><td class="sep"></td><td>รวม</td><td></td><td class="n">${n(sc)}</td></tr>
+    <tr class="b"><td></td><td>ยอดคงเหลือ</td><td></td><td class="n">${bal>0?n(bal):0}</td><td class="sep"></td><td>ยอดคงเหลือ</td><td></td><td class="n">${bal<0?n(-bal):0}</td></tr></table></div></section>`});
+  return h}
+
+function trial(){
+  const m={};D.forEach(e=>e[3].forEach(([c,dr=0,cr=0])=>{m[c]=(m[c]||0)+dr-cr}));
+  let TD=0,TC=0,h='<div class="card"><h2>งบทดลอง ณ วันที่ 31 มีนาคม 2569</h2><div class="tw"><table><tr><th>เลขที่บัญชี</th><th>ชื่อบัญชี</th><th class="n">เดบิต (บาท)</th><th class="n">เครดิต (บาท)</th></tr>';
+  Object.keys(m).sort().forEach(c=>{const b=m[c],d=b>0?b:0,k=b<0?-b:0;TD+=d;TC+=k;h+=`<tr><td>${c}</td><td>${A[c]}</td><td class="n">${n(d)||0}</td><td class="n">${n(k)||0}</td></tr>`});
+  return h+`<tr class="t"><td></td><td>รวม</td><td class="n">${n(TD)}</td><td class="n">${n(TC)}</td></tr></table></div><p class="${TD===TC?'ok':''}">ตรวจสอบ: เดบิต − เครดิต = ${n(TD-TC)||0} ${TD===TC?'✓ งบทดลองสมดุล':''}</p></div>`}
+
+function render(){
+  $('tabs').innerHTML=TABS.map(([k,t])=>`<button role="tab" data-t="${k}" aria-selected="${tab===k}">${t}</button>`).join('');
+  $('view').innerHTML=tab==='L'?'<p class="sub">คำนวณอัตโนมัติจากสมุดรายวันทั้ง 5 เล่ม</p>'+ledger():tab==='T'?trial():tab==='N'?'<div class="card"><h2>สมมติฐานที่ใช้ในการบันทึกบัญชี</h2><ol>'+NOTES.map(x=>`<li>${x}</li>`).join('')+'</ol></div>':journal(tab)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){tab=b.dataset.t;render();window.scrollTo(0,0)}});
+render();
+</script></body></html>
